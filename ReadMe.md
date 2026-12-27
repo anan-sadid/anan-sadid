@@ -1,5 +1,5 @@
 # 💫 About Me:
-- 🎓 Computer Science and Engineering Student.<br>- 🔐 Interested in Cybersecurity and Information Security.<br>- 🛡️ Exploring Blue Team, SOC Analysis and Ethical Hacking.<br>- 💻 Working with Python, C , C++,SQL,JAVA.MYSQL,CSS,HTML,<br>- 🐧 Exploring Linux and Network Security.<br>- 🤖 Interested in Robotics and Embedded Systems.<br>- 📚 Continuously learning and building practical projects.
+- 🎓 Computer Science and Engineering Student.<br>- 🔐 Interested in Cybersecurity and Information Security.<br>- 🛡️ Exploring Blue Team, SOC Analysis and Ethical Hacking.<br>- 💻 Working with Python, C++,SQL,JAVA,MYSQL<br>- 🐧 Exploring Linux and Network Security.<br>- 🤖 Interested in Robotics and Embedded Systems.<br>- 📚 Continuously learning and building practical projects.
 
 
 ## 🌐 Socials:
